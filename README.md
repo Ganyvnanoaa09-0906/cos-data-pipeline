@@ -15,6 +15,7 @@ clean.py                清洗：md5 去重、最小尺寸、EXIF 转正、方�
 pack.py                 打包：manifest、train/val 固定 seed 划分、可选 zip
 config.example.json     参数示例
 docs/METHOD.md          方法论与坑
+STATS.md                实测数据统计（规模/来源/清洗率/吞吐）
 ```
 
 ## 快速开始
