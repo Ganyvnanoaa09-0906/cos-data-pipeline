@@ -1,0 +1,23 @@
+# ??
+raw/
+keep/
+clean/
+dataset/
+reject/
+*.zip
+
+# ??
+_curl*.txt
+*cookie*
+*token*.txt
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ??
+.DS_Store
+Thumbs.db

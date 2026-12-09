@@ -1,0 +1,6 @@
+{
+  "downloader": {"out": "./raw", "delay": 0.8},
+  "filter_clip": {"keep": "./keep", "reject": "./reject", "min_side": 256, "batch": 24, "threads": 4},
+  "clean": {"out": "./clean", "min_side": 320, "square": true, "size": 512, "format": "jpg", "quality": 90},
+  "pack": {"out": "./dataset", "val_ratio": 0.1, "seed": 20240101}
+}
