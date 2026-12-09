@@ -52,4 +52,4 @@ python pack.py --src ./clean --out ./dataset --val-ratio 0.1 --seed 20240101
 
 ## License
 
-MIT
+0BSD（零条款 BSD，随便用，无需署名）
